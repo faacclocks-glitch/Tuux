@@ -1284,7 +1284,7 @@ def confirmar_pedido():
             mensaje += "- Mi compra excede el límite permitido"
 
     # Enviar siempre al número fijo de WhatsApp
-    numero = "525588182650"
+    numero = "529993275675"
     
     # Asegurarse de que el número solo contiene dígitos
     numero = ''.join(filter(str.isdigit, numero))
@@ -2498,7 +2498,7 @@ def market():
     from urllib.parse import quote
     
     whatsapp_url = (
-        'https://wa.me/5215588182650?text='
+        'https://wa.me/529993275675?text='
         + quote(mensaje_whatsapp)
     )
     
